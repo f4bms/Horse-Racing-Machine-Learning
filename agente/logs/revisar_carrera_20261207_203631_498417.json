@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-07T20:36:31",
+  "accion": "revisar_carrera",
+  "entradas": {
+    "race_id": 99999
+  },
+  "pasos": [
+    "predecir_carrera",
+    "resultado_real",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera",
+      "titulo": null,
+      "entrada": {
+        "race_id": 99999
+      },
+      "salida": {
+        "error": "No existe la carrera 99999. Los race_id van de 0 a 6348."
+      },
+      "es_error": true,
+      "ms": 1
+    },
+    {
+      "herramienta": "resultado_real",
+      "entrada": {
+        "race_id": 99999
+      },
+      "omitida": true,
+      "motivo": "No hay una predicción válida que explicar o revisar."
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 2
+    }
+  ],
+  "respuesta": "No se pudo completar predecir_carrera: No existe la carrera 99999. Los race_id van de 0 a 6348.",
+  "segundos": 0.003
+}

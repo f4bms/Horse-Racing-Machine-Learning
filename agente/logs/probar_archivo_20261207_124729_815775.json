@@ -1,0 +1,3574 @@
+{
+  "fecha": "2026-12-07T12:47:29",
+  "accion": "probar_archivo",
+  "entradas": {
+    "ruta": "/home/feyzcht/Documents/Universidad/IA/Proyecto/Horse-Racing-Machine-Learning/agente/carreras_prueba.json",
+    "carreras": 10
+  },
+  "pasos": [
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "predecir_carrera_nueva",
+    "resultado_real",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6339 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1200,
+            "going": "GOOD",
+            "horse_ratings": "80-60",
+            "prize": 1235000.0,
+            "race_class": 3
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 80,
+              "declared_weight": 1080.0,
+              "actual_weight": 133,
+              "draw": 1,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.06155490504233821,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 71,
+              "declared_weight": 1214.0,
+              "actual_weight": 130,
+              "draw": 14,
+              "horse_win_rate": 0.0891953742713594,
+              "jockey_win_rate": 0.07978138896137207,
+              "trainer_win_rate": 0.07144061334998249,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 8,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 75,
+              "declared_weight": 1109.0,
+              "actual_weight": 126,
+              "draw": 11,
+              "horse_win_rate": 0.10532061053557433,
+              "jockey_win_rate": 0.052575134706141044,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 75,
+              "declared_weight": 1106.0,
+              "actual_weight": 128,
+              "draw": 2,
+              "horse_win_rate": 0.09812483138634608,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.08502244485284477,
+              "horse_days_since_last": 49.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 73,
+              "declared_weight": 1190.0,
+              "actual_weight": 126,
+              "draw": 8,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.12257042353286103,
+              "trainer_win_rate": 0.07509888961324533,
+              "horse_days_since_last": 42.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 72,
+              "declared_weight": 1083.0,
+              "actual_weight": 125,
+              "draw": 13,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.07357618048235325,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 72,
+              "declared_weight": 1114.0,
+              "actual_weight": 125,
+              "draw": 5,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.05383123946503879,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 71,
+              "declared_weight": 1044.0,
+              "actual_weight": 124,
+              "draw": 12,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 18.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 70,
+              "declared_weight": 1106.0,
+              "actual_weight": 121,
+              "draw": 10,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.06372529953745235,
+              "trainer_win_rate": 0.06931371313921987,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 70,
+              "declared_weight": 1099.0,
+              "actual_weight": 123,
+              "draw": 9,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.08262196676972537,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 68,
+              "declared_weight": 1257.0,
+              "actual_weight": 119,
+              "draw": 4,
+              "horse_win_rate": 0.07700704616737788,
+              "jockey_win_rate": 0.053516360545829915,
+              "trainer_win_rate": 0.08686067383706549,
+              "horse_days_since_last": 18.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 66,
+              "declared_weight": 1210.0,
+              "actual_weight": 119,
+              "draw": 7,
+              "horse_win_rate": 0.09353955889165701,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 62,
+              "declared_weight": 1087.0,
+              "actual_weight": 115,
+              "draw": 6,
+              "horse_win_rate": 0.07627364572768856,
+              "jockey_win_rate": 0.07229144389769704,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 182.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Brown",
+              "horse_rating": 62,
+              "declared_weight": 1109.0,
+              "actual_weight": 115,
+              "draw": 3,
+              "horse_win_rate": 0.07700704616737788,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.08326272331058353,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 12,
+            "prob_ganar": 0.283
+          },
+          {
+            "ranking": 2,
+            "horse_no": 4,
+            "prob_ganar": 0.2017
+          },
+          {
+            "ranking": 3,
+            "horse_no": 5,
+            "prob_ganar": 0.0906
+          },
+          {
+            "ranking": 4,
+            "horse_no": 2,
+            "prob_ganar": 0.0771
+          },
+          {
+            "ranking": 5,
+            "horse_no": 14,
+            "prob_ganar": 0.0621
+          },
+          {
+            "ranking": 6,
+            "horse_no": 1,
+            "prob_ganar": 0.0553
+          },
+          {
+            "ranking": 7,
+            "horse_no": 8,
+            "prob_ganar": 0.0552
+          },
+          {
+            "ranking": 8,
+            "horse_no": 10,
+            "prob_ganar": 0.0381
+          },
+          {
+            "ranking": 9,
+            "horse_no": 11,
+            "prob_ganar": 0.0285
+          },
+          {
+            "ranking": 10,
+            "horse_no": 3,
+            "prob_ganar": 0.0261
+          },
+          {
+            "ranking": 11,
+            "horse_no": 6,
+            "prob_ganar": 0.0246
+          },
+          {
+            "ranking": 12,
+            "horse_no": 13,
+            "prob_ganar": 0.0241
+          },
+          {
+            "ranking": 13,
+            "horse_no": 7,
+            "prob_ganar": 0.0201
+          },
+          {
+            "ranking": 14,
+            "horse_no": 9,
+            "prob_ganar": 0.0135
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 18
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6339
+      },
+      "salida": {
+        "race_id": 6339,
+        "ganadores": [
+          2
+        ],
+        "podio": [
+          {
+            "horse_no": 2,
+            "posicion": 1
+          },
+          {
+            "horse_no": 14,
+            "posicion": 2
+          },
+          {
+            "horse_no": 4,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 12,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 4,
+        "favorito_del_mercado": {
+          "horse_no": 4,
+          "cuota_final": 1.3,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 14
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6340 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1800,
+            "going": "GOOD",
+            "horse_ratings": "80-55",
+            "prize": 1235000.0,
+            "race_class": 3
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 80,
+              "declared_weight": 1086.0,
+              "actual_weight": 123,
+              "draw": 10,
+              "horse_win_rate": 0.0917394400117275,
+              "jockey_win_rate": 0.03964719208617475,
+              "trainer_win_rate": 0.08326272331058353,
+              "horse_days_since_last": 25.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 3,
+              "horse_country": "FR",
+              "horse_type": "Colt",
+              "horse_rating": 79,
+              "declared_weight": 1018.0,
+              "actual_weight": 132,
+              "draw": 13,
+              "horse_win_rate": 0.08043511429827946,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.057464407589982794,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 78,
+              "declared_weight": 980.0,
+              "actual_weight": 129,
+              "draw": 14,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.052575134706141044,
+              "trainer_win_rate": 0.07100158300923323,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 74,
+              "declared_weight": 1055.0,
+              "actual_weight": 127,
+              "draw": 9,
+              "horse_win_rate": 0.0702520421176079,
+              "jockey_win_rate": 0.0703392668147333,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 73,
+              "declared_weight": 1087.0,
+              "actual_weight": 124,
+              "draw": 4,
+              "horse_win_rate": 0.0848197695034517,
+              "jockey_win_rate": 0.053516360545829915,
+              "trainer_win_rate": 0.08686067383706549,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 4,
+              "horse_country": "FR",
+              "horse_type": "Gelding",
+              "horse_rating": 69,
+              "declared_weight": 1071.0,
+              "actual_weight": 122,
+              "draw": 12,
+              "horse_win_rate": 0.07775468739230389,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.07357618048235325,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 4,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 69,
+              "declared_weight": 1032.0,
+              "actual_weight": 122,
+              "draw": 3,
+              "horse_win_rate": 0.07570363698661596,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 11.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 68,
+              "declared_weight": 1171.0,
+              "actual_weight": 121,
+              "draw": 8,
+              "horse_win_rate": 0.0877959017667307,
+              "jockey_win_rate": 0.07978138896137207,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 68,
+              "declared_weight": 1095.0,
+              "actual_weight": 119,
+              "draw": 1,
+              "horse_win_rate": 0.0851683177404773,
+              "jockey_win_rate": 0.06372529953745235,
+              "trainer_win_rate": 0.09932162198371669,
+              "horse_days_since_last": 11.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 66,
+              "declared_weight": 1133.0,
+              "actual_weight": 117,
+              "draw": 11,
+              "horse_win_rate": 0.08668293544415197,
+              "jockey_win_rate": 0.06044932997873693,
+              "trainer_win_rate": 0.07144061334998249,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 65,
+              "declared_weight": 1181.0,
+              "actual_weight": 118,
+              "draw": 5,
+              "horse_win_rate": 0.06730027564207815,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.08384589404889037,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 65,
+              "declared_weight": 1133.0,
+              "actual_weight": 120,
+              "draw": 2,
+              "horse_win_rate": 0.10007938910370273,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 60,
+              "declared_weight": 1102.0,
+              "actual_weight": 115,
+              "draw": 7,
+              "horse_win_rate": 0.08115975496763334,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 7,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 60,
+              "declared_weight": 1064.0,
+              "actual_weight": 113,
+              "draw": 6,
+              "horse_win_rate": 0.08456854085498099,
+              "jockey_win_rate": 0.08871093502324413,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 12,
+            "prob_ganar": 0.153
+          },
+          {
+            "ranking": 2,
+            "horse_no": 13,
+            "prob_ganar": 0.1419
+          },
+          {
+            "ranking": 3,
+            "horse_no": 7,
+            "prob_ganar": 0.1084
+          },
+          {
+            "ranking": 4,
+            "horse_no": 11,
+            "prob_ganar": 0.0938
+          },
+          {
+            "ranking": 5,
+            "horse_no": 8,
+            "prob_ganar": 0.0886
+          },
+          {
+            "ranking": 6,
+            "horse_no": 2,
+            "prob_ganar": 0.0834
+          },
+          {
+            "ranking": 7,
+            "horse_no": 14,
+            "prob_ganar": 0.0745
+          },
+          {
+            "ranking": 8,
+            "horse_no": 4,
+            "prob_ganar": 0.0666
+          },
+          {
+            "ranking": 9,
+            "horse_no": 9,
+            "prob_ganar": 0.0404
+          },
+          {
+            "ranking": 10,
+            "horse_no": 5,
+            "prob_ganar": 0.0377
+          },
+          {
+            "ranking": 11,
+            "horse_no": 6,
+            "prob_ganar": 0.0368
+          },
+          {
+            "ranking": 12,
+            "horse_no": 10,
+            "prob_ganar": 0.0278
+          },
+          {
+            "ranking": 13,
+            "horse_no": 1,
+            "prob_ganar": 0.0278
+          },
+          {
+            "ranking": 14,
+            "horse_no": 3,
+            "prob_ganar": 0.0193
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 15
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6340
+      },
+      "salida": {
+        "race_id": 6340,
+        "ganadores": [
+          4
+        ],
+        "podio": [
+          {
+            "horse_no": 4,
+            "posicion": 1
+          },
+          {
+            "horse_no": 1,
+            "posicion": 2
+          },
+          {
+            "horse_no": 8,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 12,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 8,
+        "favorito_del_mercado": {
+          "horse_no": 12,
+          "cuota_final": 3.4,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 9
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6341 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1400,
+            "going": "GOOD",
+            "horse_ratings": "80-60",
+            "prize": 1235000.0,
+            "race_class": 3
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 79,
+              "declared_weight": 1128.0,
+              "actual_weight": 133,
+              "draw": 13,
+              "horse_win_rate": 0.07215074595862432,
+              "jockey_win_rate": 0.14915132502636957,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 35.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 78,
+              "declared_weight": 1103.0,
+              "actual_weight": 132,
+              "draw": 8,
+              "horse_win_rate": 0.07700704616737788,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.09932162198371669,
+              "horse_days_since_last": 49.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 78,
+              "declared_weight": 1096.0,
+              "actual_weight": 132,
+              "draw": 1,
+              "horse_win_rate": 0.08832090981771863,
+              "jockey_win_rate": 0.08871093502324413,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 76,
+              "declared_weight": 1197.0,
+              "actual_weight": 130,
+              "draw": 3,
+              "horse_win_rate": 0.0917394400117275,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": 39.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 74,
+              "declared_weight": 1170.0,
+              "actual_weight": 128,
+              "draw": 10,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 73,
+              "declared_weight": 1007.0,
+              "actual_weight": 125,
+              "draw": 2,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.06372529953745235,
+              "trainer_win_rate": 0.07100158300923323,
+              "horse_days_since_last": 11.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 70,
+              "declared_weight": 1041.0,
+              "actual_weight": 124,
+              "draw": 6,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.07229144389769704,
+              "trainer_win_rate": 0.06155490504233821,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 67,
+              "declared_weight": 1105.0,
+              "actual_weight": 121,
+              "draw": 11,
+              "horse_win_rate": 0.0926734518648824,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.06931371313921987,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 66,
+              "declared_weight": 1078.0,
+              "actual_weight": 120,
+              "draw": 4,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.07978138896137207,
+              "trainer_win_rate": 0.06538851816193599,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 4,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 65,
+              "declared_weight": 1224.0,
+              "actual_weight": 109,
+              "draw": 5,
+              "horse_win_rate": 0.09742241417174602,
+              "jockey_win_rate": 0.03964719208617475,
+              "trainer_win_rate": 0.07357618048235325,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 63,
+              "declared_weight": 1127.0,
+              "actual_weight": 117,
+              "draw": 12,
+              "horse_win_rate": 0.08832090981771863,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 63,
+              "declared_weight": 1179.0,
+              "actual_weight": 117,
+              "draw": 14,
+              "horse_win_rate": 0.07484797010661028,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 39.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 61,
+              "declared_weight": 1064.0,
+              "actual_weight": 113,
+              "draw": 9,
+              "horse_win_rate": 0.07766148966730431,
+              "jockey_win_rate": 0.052575134706141044,
+              "trainer_win_rate": 0.08686067383706549,
+              "horse_days_since_last": 71.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 61,
+              "declared_weight": 1171.0,
+              "actual_weight": 113,
+              "draw": 7,
+              "horse_win_rate": 0.08137181139355529,
+              "jockey_win_rate": 0.06044932997873693,
+              "trainer_win_rate": 0.08326272331058353,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 11,
+            "prob_ganar": 0.2425
+          },
+          {
+            "ranking": 2,
+            "horse_no": 4,
+            "prob_ganar": 0.1574
+          },
+          {
+            "ranking": 3,
+            "horse_no": 1,
+            "prob_ganar": 0.1086
+          },
+          {
+            "ranking": 4,
+            "horse_no": 3,
+            "prob_ganar": 0.1051
+          },
+          {
+            "ranking": 5,
+            "horse_no": 2,
+            "prob_ganar": 0.0895
+          },
+          {
+            "ranking": 6,
+            "horse_no": 8,
+            "prob_ganar": 0.0646
+          },
+          {
+            "ranking": 7,
+            "horse_no": 5,
+            "prob_ganar": 0.05
+          },
+          {
+            "ranking": 8,
+            "horse_no": 12,
+            "prob_ganar": 0.0405
+          },
+          {
+            "ranking": 9,
+            "horse_no": 14,
+            "prob_ganar": 0.0339
+          },
+          {
+            "ranking": 10,
+            "horse_no": 10,
+            "prob_ganar": 0.0274
+          },
+          {
+            "ranking": 11,
+            "horse_no": 7,
+            "prob_ganar": 0.0213
+          },
+          {
+            "ranking": 12,
+            "horse_no": 13,
+            "prob_ganar": 0.021
+          },
+          {
+            "ranking": 13,
+            "horse_no": 6,
+            "prob_ganar": 0.0207
+          },
+          {
+            "ranking": 14,
+            "horse_no": 9,
+            "prob_ganar": 0.0174
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 15
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6341
+      },
+      "salida": {
+        "race_id": 6341,
+        "ganadores": [
+          3
+        ],
+        "podio": [
+          {
+            "horse_no": 3,
+            "posicion": 1
+          },
+          {
+            "horse_no": 11,
+            "posicion": 2
+          },
+          {
+            "horse_no": 5,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 11,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 4,
+        "favorito_del_mercado": {
+          "horse_no": 11,
+          "cuota_final": 1.8,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6342 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 2400,
+            "going": "GOOD",
+            "horse_ratings": "G",
+            "prize": 16500000.0,
+            "race_class": 11
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Colt",
+              "horse_rating": 100,
+              "declared_weight": 1069.0,
+              "actual_weight": 126,
+              "draw": 10,
+              "horse_win_rate": 0.08832090981771863,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.08143584128380259,
+              "horse_days_since_last": 231.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 3,
+              "horse_country": "FR",
+              "horse_type": "Colt",
+              "horse_rating": 100,
+              "declared_weight": 1108.0,
+              "actual_weight": 126,
+              "draw": 1,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.0703392668147333,
+              "trainer_win_rate": 0.07976825499409662,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 3,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1198.0,
+              "actual_weight": 126,
+              "draw": 7,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.05383123946503879,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Colt",
+              "horse_rating": 100,
+              "declared_weight": 1069.0,
+              "actual_weight": 126,
+              "draw": 9,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.08292635898823768,
+              "horse_days_since_last": 231.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 5,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 115,
+              "declared_weight": 1129.0,
+              "actual_weight": 126,
+              "draw": 6,
+              "horse_win_rate": 0.07507277334506084,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "FR",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 970.0,
+              "actual_weight": 126,
+              "draw": 8,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.09623781539814712,
+              "trainer_win_rate": 0.0791376759032342,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Colt",
+              "horse_rating": 100,
+              "declared_weight": 1042.0,
+              "actual_weight": 126,
+              "draw": 4,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.12257042353286103,
+              "trainer_win_rate": 0.08016340626374317,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 3,
+              "horse_country": "ARG",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1062.0,
+              "actual_weight": 126,
+              "draw": 14,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 6,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 110,
+              "declared_weight": 1154.0,
+              "actual_weight": 126,
+              "draw": 5,
+              "horse_win_rate": 0.10875893334353116,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.07100158300923323,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Brown",
+              "horse_rating": 100,
+              "declared_weight": 1055.0,
+              "actual_weight": 126,
+              "draw": 11,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 94,
+              "declared_weight": 1159.0,
+              "actual_weight": 126,
+              "draw": 2,
+              "horse_win_rate": 0.09742241417174602,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1144.0,
+              "actual_weight": 126,
+              "draw": 3,
+              "horse_win_rate": 0.07265107097909113,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "JPN",
+              "horse_type": "Mare",
+              "horse_rating": 100,
+              "declared_weight": 1027.0,
+              "actual_weight": 122,
+              "draw": 12,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.09097524849550985,
+              "trainer_win_rate": 0.07976825499409662,
+              "horse_days_since_last": 231.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Mare",
+              "horse_rating": 100,
+              "declared_weight": 1030.0,
+              "actual_weight": 122,
+              "draw": 13,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.0926734518648824,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 11,
+            "prob_ganar": 0.1495
+          },
+          {
+            "ranking": 2,
+            "horse_no": 1,
+            "prob_ganar": 0.1247
+          },
+          {
+            "ranking": 3,
+            "horse_no": 7,
+            "prob_ganar": 0.1078
+          },
+          {
+            "ranking": 4,
+            "horse_no": 5,
+            "prob_ganar": 0.0854
+          },
+          {
+            "ranking": 5,
+            "horse_no": 12,
+            "prob_ganar": 0.0838
+          },
+          {
+            "ranking": 6,
+            "horse_no": 4,
+            "prob_ganar": 0.0819
+          },
+          {
+            "ranking": 7,
+            "horse_no": 9,
+            "prob_ganar": 0.0799
+          },
+          {
+            "ranking": 8,
+            "horse_no": 13,
+            "prob_ganar": 0.0524
+          },
+          {
+            "ranking": 9,
+            "horse_no": 14,
+            "prob_ganar": 0.0506
+          },
+          {
+            "ranking": 10,
+            "horse_no": 6,
+            "prob_ganar": 0.0465
+          },
+          {
+            "ranking": 11,
+            "horse_no": 2,
+            "prob_ganar": 0.0416
+          },
+          {
+            "ranking": 12,
+            "horse_no": 10,
+            "prob_ganar": 0.036
+          },
+          {
+            "ranking": 13,
+            "horse_no": 8,
+            "prob_ganar": 0.0341
+          },
+          {
+            "ranking": 14,
+            "horse_no": 3,
+            "prob_ganar": 0.0258
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 15
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6342
+      },
+      "salida": {
+        "race_id": 6342,
+        "ganadores": [
+          4
+        ],
+        "podio": [
+          {
+            "horse_no": 4,
+            "posicion": 1
+          },
+          {
+            "horse_no": 1,
+            "posicion": 2
+          },
+          {
+            "horse_no": 7,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 11,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 6,
+        "favorito_del_mercado": {
+          "horse_no": 1,
+          "cuota_final": 1.5,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 9
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6343 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1200,
+            "going": "GOOD",
+            "horse_ratings": "G",
+            "prize": 18500000.0,
+            "race_class": 11
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 6,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 126,
+              "declared_weight": 1194.0,
+              "actual_weight": 126,
+              "draw": 2,
+              "horse_win_rate": 0.13340610667839414,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 128,
+              "declared_weight": 1078.0,
+              "actual_weight": 126,
+              "draw": 5,
+              "horse_win_rate": 0.1239710867381177,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.07144061334998249,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 5,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 127,
+              "declared_weight": 1149.0,
+              "actual_weight": 126,
+              "draw": 1,
+              "horse_win_rate": 0.1291026838823169,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 126,
+              "declared_weight": 1154.0,
+              "actual_weight": 126,
+              "draw": 4,
+              "horse_win_rate": 0.11118575043937863,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 4,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 126,
+              "declared_weight": 1153.0,
+              "actual_weight": 126,
+              "draw": 7,
+              "horse_win_rate": 0.1131194156644113,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1147.0,
+              "actual_weight": 126,
+              "draw": 12,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Brown",
+              "horse_rating": 100,
+              "declared_weight": 1058.0,
+              "actual_weight": 126,
+              "draw": 8,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1037.0,
+              "actual_weight": 126,
+              "draw": 13,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.09623781539814712,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1028.0,
+              "actual_weight": 126,
+              "draw": 10,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.07243556100474555,
+              "trainer_win_rate": 0.07992747306793714,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 108,
+              "declared_weight": 1212.0,
+              "actual_weight": 126,
+              "draw": 3,
+              "horse_win_rate": 0.11118575043937863,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.08384589404889037,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 3,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1072.0,
+              "actual_weight": 126,
+              "draw": 11,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Brown",
+              "horse_rating": 100,
+              "declared_weight": 1365.0,
+              "actual_weight": 126,
+              "draw": 6,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.06535722655674653,
+              "trainer_win_rate": 0.08032028181416145,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 6,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 114,
+              "declared_weight": 1152.0,
+              "actual_weight": 126,
+              "draw": 9,
+              "horse_win_rate": 0.0925103596756916,
+              "jockey_win_rate": 0.07229144389769704,
+              "trainer_win_rate": 0.08384589404889037,
+              "horse_days_since_last": 224.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 5,
+            "prob_ganar": 0.3376
+          },
+          {
+            "ranking": 2,
+            "horse_no": 2,
+            "prob_ganar": 0.1426
+          },
+          {
+            "ranking": 3,
+            "horse_no": 4,
+            "prob_ganar": 0.1409
+          },
+          {
+            "ranking": 4,
+            "horse_no": 1,
+            "prob_ganar": 0.1116
+          },
+          {
+            "ranking": 5,
+            "horse_no": 3,
+            "prob_ganar": 0.0796
+          },
+          {
+            "ranking": 6,
+            "horse_no": 6,
+            "prob_ganar": 0.0409
+          },
+          {
+            "ranking": 7,
+            "horse_no": 10,
+            "prob_ganar": 0.0329
+          },
+          {
+            "ranking": 8,
+            "horse_no": 8,
+            "prob_ganar": 0.0226
+          },
+          {
+            "ranking": 9,
+            "horse_no": 12,
+            "prob_ganar": 0.0205
+          },
+          {
+            "ranking": 10,
+            "horse_no": 14,
+            "prob_ganar": 0.0187
+          },
+          {
+            "ranking": 11,
+            "horse_no": 9,
+            "prob_ganar": 0.0185
+          },
+          {
+            "ranking": 12,
+            "horse_no": 7,
+            "prob_ganar": 0.0176
+          },
+          {
+            "ranking": 13,
+            "horse_no": 11,
+            "prob_ganar": 0.016
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 16
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6343
+      },
+      "salida": {
+        "race_id": 6343,
+        "ganadores": [
+          1
+        ],
+        "podio": [
+          {
+            "horse_no": 1,
+            "posicion": 1
+          },
+          {
+            "horse_no": 2,
+            "posicion": 2
+          },
+          {
+            "horse_no": 3,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 5,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 4,
+        "favorito_del_mercado": {
+          "horse_no": 2,
+          "cuota_final": 2.2,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6344 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1400,
+            "going": "GOOD",
+            "horse_ratings": "115-95",
+            "prize": 2500000.0,
+            "race_class": 1
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 114,
+              "declared_weight": 1177.0,
+              "actual_weight": 133,
+              "draw": 8,
+              "horse_win_rate": 0.11223114767670374,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 196.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 6,
+              "horse_country": "USA",
+              "horse_type": "Gelding",
+              "horse_rating": 112,
+              "declared_weight": 1161.0,
+              "actual_weight": 131,
+              "draw": 2,
+              "horse_win_rate": 0.08403612825501755,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.09932162198371669,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 110,
+              "declared_weight": 1139.0,
+              "actual_weight": 129,
+              "draw": 10,
+              "horse_win_rate": 0.1328206442602416,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.08686067383706549,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 4,
+              "horse_country": "USA",
+              "horse_type": "Gelding",
+              "horse_rating": 107,
+              "declared_weight": 1034.0,
+              "actual_weight": 126,
+              "draw": 4,
+              "horse_win_rate": 0.10176892204582458,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.08686067383706549,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 107,
+              "declared_weight": 1168.0,
+              "actual_weight": 126,
+              "draw": 7,
+              "horse_win_rate": 0.11118041905878809,
+              "jockey_win_rate": 0.07229144389769704,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 106,
+              "declared_weight": 1136.0,
+              "actual_weight": 125,
+              "draw": 9,
+              "horse_win_rate": 0.11772044370930504,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.08262196676972537,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 104,
+              "declared_weight": 1249.0,
+              "actual_weight": 123,
+              "draw": 3,
+              "horse_win_rate": 0.09442200756044622,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 100,
+              "declared_weight": 1134.0,
+              "actual_weight": 119,
+              "draw": 1,
+              "horse_win_rate": 0.10288535328418037,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 99,
+              "declared_weight": 1201.0,
+              "actual_weight": 119,
+              "draw": 5,
+              "horse_win_rate": 0.09781002106321278,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 95,
+              "declared_weight": 1068.0,
+              "actual_weight": 114,
+              "draw": 6,
+              "horse_win_rate": 0.09917777298565135,
+              "jockey_win_rate": 0.07978138896137207,
+              "trainer_win_rate": 0.08502244485284477,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 7,
+            "prob_ganar": 0.2384
+          },
+          {
+            "ranking": 2,
+            "horse_no": 3,
+            "prob_ganar": 0.1465
+          },
+          {
+            "ranking": 3,
+            "horse_no": 4,
+            "prob_ganar": 0.1373
+          },
+          {
+            "ranking": 4,
+            "horse_no": 1,
+            "prob_ganar": 0.1121
+          },
+          {
+            "ranking": 5,
+            "horse_no": 9,
+            "prob_ganar": 0.101
+          },
+          {
+            "ranking": 6,
+            "horse_no": 6,
+            "prob_ganar": 0.0881
+          },
+          {
+            "ranking": 7,
+            "horse_no": 11,
+            "prob_ganar": 0.0644
+          },
+          {
+            "ranking": 8,
+            "horse_no": 10,
+            "prob_ganar": 0.0404
+          },
+          {
+            "ranking": 9,
+            "horse_no": 2,
+            "prob_ganar": 0.0363
+          },
+          {
+            "ranking": 10,
+            "horse_no": 5,
+            "prob_ganar": 0.0354
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 18
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6344
+      },
+      "salida": {
+        "race_id": 6344,
+        "ganadores": [
+          6
+        ],
+        "podio": [
+          {
+            "horse_no": 6,
+            "posicion": 1
+          },
+          {
+            "horse_no": 7,
+            "posicion": 2
+          },
+          {
+            "horse_no": 5,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 7,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 6,
+        "favorito_del_mercado": {
+          "horse_no": 7,
+          "cuota_final": 3.3,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6345 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1600,
+            "going": "GOOD",
+            "horse_ratings": "G",
+            "prize": 23000000.0,
+            "race_class": 11
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 136,
+              "declared_weight": 1256.0,
+              "actual_weight": 126,
+              "draw": 14,
+              "horse_win_rate": 0.1667394400117275,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 124,
+              "declared_weight": 1163.0,
+              "actual_weight": 126,
+              "draw": 6,
+              "horse_win_rate": 0.14056803968105205,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1091.0,
+              "actual_weight": 126,
+              "draw": 2,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.07243556100474555,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 5,
+              "horse_country": "USA",
+              "horse_type": "Gelding",
+              "horse_rating": 122,
+              "declared_weight": 1192.0,
+              "actual_weight": 126,
+              "draw": 10,
+              "horse_win_rate": 0.09409173334536154,
+              "jockey_win_rate": 0.12257042353286103,
+              "trainer_win_rate": 0.07509888961324533,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 5,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 126,
+              "declared_weight": 1156.0,
+              "actual_weight": 126,
+              "draw": 13,
+              "horse_win_rate": 0.11389213659680732,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "FR",
+              "horse_type": "Colt",
+              "horse_rating": 123,
+              "declared_weight": 1062.0,
+              "actual_weight": 126,
+              "draw": 5,
+              "horse_win_rate": 0.10722082858399375,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1103.0,
+              "actual_weight": 126,
+              "draw": 9,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.08292635898823768,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 119,
+              "declared_weight": 1164.0,
+              "actual_weight": 126,
+              "draw": 1,
+              "horse_win_rate": 0.11871807458819746,
+              "jockey_win_rate": 0.0703392668147333,
+              "trainer_win_rate": 0.08262196676972537,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 6,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 120,
+              "declared_weight": 1202.0,
+              "actual_weight": 126,
+              "draw": 12,
+              "horse_win_rate": 0.08600572501099453,
+              "jockey_win_rate": 0.053516360545829915,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1108.0,
+              "actual_weight": 126,
+              "draw": 7,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.08143584128380259,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 110,
+              "declared_weight": 1150.0,
+              "actual_weight": 126,
+              "draw": 4,
+              "horse_win_rate": 0.07758707597990155,
+              "jockey_win_rate": 0.08871093502324413,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 4,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1161.0,
+              "actual_weight": 126,
+              "draw": 8,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.07945171429967561,
+              "horse_days_since_last": 364.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 119,
+              "declared_weight": 1135.0,
+              "actual_weight": 126,
+              "draw": 3,
+              "horse_win_rate": 0.1352138090216874,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 116,
+              "declared_weight": 1149.0,
+              "actual_weight": 126,
+              "draw": 11,
+              "horse_win_rate": 0.10007938910370273,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "horse_rating: valores [136] fuera del rango de train [15, 134].",
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 1,
+            "prob_ganar": 0.368
+          },
+          {
+            "ranking": 2,
+            "horse_no": 2,
+            "prob_ganar": 0.1102
+          },
+          {
+            "ranking": 3,
+            "horse_no": 5,
+            "prob_ganar": 0.0913
+          },
+          {
+            "ranking": 4,
+            "horse_no": 6,
+            "prob_ganar": 0.0792
+          },
+          {
+            "ranking": 5,
+            "horse_no": 13,
+            "prob_ganar": 0.0761
+          },
+          {
+            "ranking": 6,
+            "horse_no": 14,
+            "prob_ganar": 0.0579
+          },
+          {
+            "ranking": 7,
+            "horse_no": 4,
+            "prob_ganar": 0.0567
+          },
+          {
+            "ranking": 8,
+            "horse_no": 7,
+            "prob_ganar": 0.0383
+          },
+          {
+            "ranking": 9,
+            "horse_no": 8,
+            "prob_ganar": 0.0272
+          },
+          {
+            "ranking": 10,
+            "horse_no": 11,
+            "prob_ganar": 0.0238
+          },
+          {
+            "ranking": 11,
+            "horse_no": 12,
+            "prob_ganar": 0.0214
+          },
+          {
+            "ranking": 12,
+            "horse_no": 3,
+            "prob_ganar": 0.0177
+          },
+          {
+            "ranking": 13,
+            "horse_no": 9,
+            "prob_ganar": 0.017
+          },
+          {
+            "ranking": 14,
+            "horse_no": 10,
+            "prob_ganar": 0.0153
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 15
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6345
+      },
+      "salida": {
+        "race_id": 6345,
+        "ganadores": [
+          5
+        ],
+        "podio": [
+          {
+            "horse_no": 5,
+            "posicion": 1
+          },
+          {
+            "horse_no": 6,
+            "posicion": 2
+          },
+          {
+            "horse_no": 14,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 1,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 3,
+        "favorito_del_mercado": {
+          "horse_no": 1,
+          "cuota_final": 3.2,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6346 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 2000,
+            "going": "GOOD",
+            "horse_ratings": "G",
+            "prize": 25000000.0,
+            "race_class": 11
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 4,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1134.0,
+              "actual_weight": 126,
+              "draw": 1,
+              "horse_win_rate": 0.0891953742713594,
+              "jockey_win_rate": 0.0926734518648824,
+              "trainer_win_rate": 0.08192348105196907,
+              "horse_days_since_last": 364.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 4,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1134.0,
+              "actual_weight": 126,
+              "draw": 8,
+              "horse_win_rate": 0.09812483138634608,
+              "jockey_win_rate": 0.12713714576569343,
+              "trainer_win_rate": 0.08292635898823768,
+              "horse_days_since_last": 224.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 6,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 128,
+              "declared_weight": 1085.0,
+              "actual_weight": 126,
+              "draw": 6,
+              "horse_win_rate": 0.14406986241125838,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 6,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 127,
+              "declared_weight": 1160.0,
+              "actual_weight": 126,
+              "draw": 4,
+              "horse_win_rate": 0.11685206424384889,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 4,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1059.0,
+              "actual_weight": 126,
+              "draw": 7,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.12257042353286103,
+              "trainer_win_rate": 0.07882611025007186,
+              "horse_days_since_last": 364.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1060.0,
+              "actual_weight": 126,
+              "draw": 2,
+              "horse_win_rate": 0.0792943841723495,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.07945171429967561,
+              "horse_days_since_last": 231.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 115,
+              "declared_weight": 1119.0,
+              "actual_weight": 126,
+              "draw": 5,
+              "horse_win_rate": 0.1291026838823169,
+              "jockey_win_rate": 0.07229144389769704,
+              "trainer_win_rate": 0.09932162198371669,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 5,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 119,
+              "declared_weight": 1150.0,
+              "actual_weight": 126,
+              "draw": 3,
+              "horse_win_rate": 0.11772044370930504,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Horse",
+              "horse_rating": 100,
+              "declared_weight": 1070.0,
+              "actual_weight": 126,
+              "draw": 9,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.07851698824909117,
+              "trainer_win_rate": 0.08127458219215149,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 5,
+              "horse_country": "SAF",
+              "horse_type": "Gelding",
+              "horse_rating": 114,
+              "declared_weight": 1063.0,
+              "actual_weight": 126,
+              "draw": 10,
+              "horse_win_rate": 0.11118575043937863,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.08384589404889037,
+              "horse_days_since_last": 35.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 5,
+              "horse_country": "USA",
+              "horse_type": "Brown",
+              "horse_rating": 102,
+              "declared_weight": 1205.0,
+              "actual_weight": 126,
+              "draw": 12,
+              "horse_win_rate": 0.08339949091975227,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 3,
+              "horse_country": "JPN",
+              "horse_type": "Filly",
+              "horse_rating": 100,
+              "declared_weight": 999.0,
+              "actual_weight": 122,
+              "draw": 11,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.07243556100474555,
+              "trainer_win_rate": 0.080087328014073,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 0
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 3,
+            "prob_ganar": 0.2779
+          },
+          {
+            "ranking": 2,
+            "horse_no": 2,
+            "prob_ganar": 0.1465
+          },
+          {
+            "ranking": 3,
+            "horse_no": 8,
+            "prob_ganar": 0.1201
+          },
+          {
+            "ranking": 4,
+            "horse_no": 1,
+            "prob_ganar": 0.0772
+          },
+          {
+            "ranking": 5,
+            "horse_no": 7,
+            "prob_ganar": 0.0714
+          },
+          {
+            "ranking": 6,
+            "horse_no": 5,
+            "prob_ganar": 0.068
+          },
+          {
+            "ranking": 7,
+            "horse_no": 4,
+            "prob_ganar": 0.0647
+          },
+          {
+            "ranking": 8,
+            "horse_no": 11,
+            "prob_ganar": 0.0488
+          },
+          {
+            "ranking": 9,
+            "horse_no": 10,
+            "prob_ganar": 0.0467
+          },
+          {
+            "ranking": 10,
+            "horse_no": 6,
+            "prob_ganar": 0.0338
+          },
+          {
+            "ranking": 11,
+            "horse_no": 9,
+            "prob_ganar": 0.0234
+          },
+          {
+            "ranking": 12,
+            "horse_no": 12,
+            "prob_ganar": 0.0214
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 16
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6346
+      },
+      "salida": {
+        "race_id": 6346,
+        "ganadores": [
+          2
+        ],
+        "podio": [
+          {
+            "horse_no": 2,
+            "posicion": 1
+          },
+          {
+            "horse_no": 8,
+            "posicion": 2
+          },
+          {
+            "horse_no": 5,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 3,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 2,
+        "favorito_del_mercado": {
+          "horse_no": 2,
+          "cuota_final": 1.7,
+          "acerto": true
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6347 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1200,
+            "going": "GOOD",
+            "horse_ratings": "100-80",
+            "prize": 1750000.0,
+            "race_class": 2
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 96,
+              "declared_weight": 1098.0,
+              "actual_weight": 133,
+              "draw": 4,
+              "horse_win_rate": 0.1250779714411366,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 94,
+              "declared_weight": 1017.0,
+              "actual_weight": 131,
+              "draw": 10,
+              "horse_win_rate": 0.1151215292159938,
+              "jockey_win_rate": 0.12388390427028392,
+              "trainer_win_rate": 0.06931371313921987,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 91,
+              "declared_weight": 1132.0,
+              "actual_weight": 128,
+              "draw": 8,
+              "horse_win_rate": 0.08857285664962213,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 88,
+              "declared_weight": 1104.0,
+              "actual_weight": 125,
+              "draw": 6,
+              "horse_win_rate": 0.0968446193661879,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 71.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 87,
+              "declared_weight": 1125.0,
+              "actual_weight": 124,
+              "draw": 5,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 87,
+              "declared_weight": 1220.0,
+              "actual_weight": 122,
+              "draw": 9,
+              "horse_win_rate": 0.07280666183097545,
+              "jockey_win_rate": 0.053516360545829915,
+              "trainer_win_rate": 0.06538851816193599,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 86,
+              "declared_weight": 1065.0,
+              "actual_weight": 123,
+              "draw": 13,
+              "horse_win_rate": 0.0960698624112584,
+              "jockey_win_rate": 0.05383123946503879,
+              "trainer_win_rate": 0.08502244485284477,
+              "horse_days_since_last": 163.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Brown",
+              "horse_rating": 86,
+              "declared_weight": 1153.0,
+              "actual_weight": 123,
+              "draw": 7,
+              "horse_win_rate": 0.09917777298565135,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.07357618048235325,
+              "horse_days_since_last": 7.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 85,
+              "declared_weight": 1113.0,
+              "actual_weight": 122,
+              "draw": 11,
+              "horse_win_rate": 0.10484507429911714,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 85,
+              "declared_weight": 1193.0,
+              "actual_weight": 112,
+              "draw": 2,
+              "horse_win_rate": 0.08341419260562315,
+              "jockey_win_rate": 0.03964719208617475,
+              "trainer_win_rate": 0.08326272331058353,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 83,
+              "declared_weight": 1188.0,
+              "actual_weight": 120,
+              "draw": 3,
+              "horse_win_rate": 0.08339949091975227,
+              "jockey_win_rate": 0.0703392668147333,
+              "trainer_win_rate": 0.08384589404889037,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 5,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 83,
+              "declared_weight": 1103.0,
+              "actual_weight": 118,
+              "draw": 14,
+              "horse_win_rate": 0.0800698624112584,
+              "jockey_win_rate": 0.06044932997873693,
+              "trainer_win_rate": 0.07144061334998249,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 81,
+              "declared_weight": 1121.0,
+              "actual_weight": 116,
+              "draw": 12,
+              "horse_win_rate": 0.09016876397664234,
+              "jockey_win_rate": 0.06372529953745235,
+              "trainer_win_rate": 0.06931371313921987,
+              "horse_days_since_last": 32.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 4,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 81,
+              "declared_weight": 1124.0,
+              "actual_weight": 116,
+              "draw": 1,
+              "horse_win_rate": 0.08189757092188454,
+              "jockey_win_rate": 0.052575134706141044,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 9,
+            "prob_ganar": 0.2372
+          },
+          {
+            "ranking": 2,
+            "horse_no": 1,
+            "prob_ganar": 0.1179
+          },
+          {
+            "ranking": 3,
+            "horse_no": 2,
+            "prob_ganar": 0.1111
+          },
+          {
+            "ranking": 4,
+            "horse_no": 8,
+            "prob_ganar": 0.1016
+          },
+          {
+            "ranking": 5,
+            "horse_no": 3,
+            "prob_ganar": 0.078
+          },
+          {
+            "ranking": 6,
+            "horse_no": 5,
+            "prob_ganar": 0.0572
+          },
+          {
+            "ranking": 7,
+            "horse_no": 4,
+            "prob_ganar": 0.0518
+          },
+          {
+            "ranking": 8,
+            "horse_no": 11,
+            "prob_ganar": 0.0517
+          },
+          {
+            "ranking": 9,
+            "horse_no": 10,
+            "prob_ganar": 0.045
+          },
+          {
+            "ranking": 10,
+            "horse_no": 14,
+            "prob_ganar": 0.043
+          },
+          {
+            "ranking": 11,
+            "horse_no": 13,
+            "prob_ganar": 0.0391
+          },
+          {
+            "ranking": 12,
+            "horse_no": 6,
+            "prob_ganar": 0.0295
+          },
+          {
+            "ranking": 13,
+            "horse_no": 12,
+            "prob_ganar": 0.0194
+          },
+          {
+            "ranking": 14,
+            "horse_no": 7,
+            "prob_ganar": 0.0176
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 14
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6347
+      },
+      "salida": {
+        "race_id": 6347,
+        "ganadores": [
+          9
+        ],
+        "podio": [
+          {
+            "horse_no": 9,
+            "posicion": 1
+          },
+          {
+            "horse_no": 6,
+            "posicion": 2
+          },
+          {
+            "horse_no": 4,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 9,
+        "modelo_acerto": true,
+        "ranking_del_ganador_segun_modelo": 1,
+        "favorito_del_mercado": {
+          "horse_no": 9,
+          "cuota_final": 1.6,
+          "acerto": true
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": "Carrera 6348 (2005-08-28)",
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 0,
+            "distance": 1600,
+            "going": "GOOD",
+            "horse_ratings": "100-80",
+            "prize": 1750000.0,
+            "race_class": 2
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 94,
+              "declared_weight": 1004.0,
+              "actual_weight": 131,
+              "draw": 9,
+              "horse_win_rate": 0.09016876397664234,
+              "jockey_win_rate": 0.06535722655674653,
+              "trainer_win_rate": 0.09932162198371669,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 93,
+              "declared_weight": 1096.0,
+              "actual_weight": 130,
+              "draw": 5,
+              "horse_win_rate": 0.08008732801407299,
+              "jockey_win_rate": 0.0950736365045766,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": null,
+              "horse_no_history": 1,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 93,
+              "declared_weight": 1218.0,
+              "actual_weight": 130,
+              "draw": 10,
+              "horse_win_rate": 0.09742241417174602,
+              "jockey_win_rate": 0.10205863837021897,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 92,
+              "declared_weight": 1172.0,
+              "actual_weight": 129,
+              "draw": 3,
+              "horse_win_rate": 0.09565244706917132,
+              "jockey_win_rate": 0.07978138896137207,
+              "trainer_win_rate": 0.08457187855273801,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 3,
+              "horse_country": "GER",
+              "horse_type": "Gelding",
+              "horse_rating": 91,
+              "declared_weight": 1147.0,
+              "actual_weight": 128,
+              "draw": 14,
+              "horse_win_rate": 0.09623781539814712,
+              "jockey_win_rate": 0.08871093502324413,
+              "trainer_win_rate": 0.09566551827186465,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 4,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 90,
+              "declared_weight": 1150.0,
+              "actual_weight": 127,
+              "draw": 7,
+              "horse_win_rate": 0.09098126282154793,
+              "jockey_win_rate": 0.07522969161509518,
+              "trainer_win_rate": 0.07357618048235325,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 4,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 89,
+              "declared_weight": 1154.0,
+              "actual_weight": 126,
+              "draw": 11,
+              "horse_win_rate": 0.08410699833115377,
+              "jockey_win_rate": 0.08574078690250049,
+              "trainer_win_rate": 0.11820715368024302,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 88,
+              "declared_weight": 1060.0,
+              "actual_weight": 125,
+              "draw": 8,
+              "horse_win_rate": 0.07570363698661596,
+              "jockey_win_rate": 0.1377214758934201,
+              "trainer_win_rate": 0.08502244485284477,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 3,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 86,
+              "declared_weight": 1068.0,
+              "actual_weight": 123,
+              "draw": 13,
+              "horse_win_rate": 0.07775468739230389,
+              "jockey_win_rate": 0.14915132502636957,
+              "trainer_win_rate": 0.07691651824236571,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 87,
+              "declared_weight": 1191.0,
+              "actual_weight": 122,
+              "draw": 6,
+              "horse_win_rate": 0.0880698624112584,
+              "jockey_win_rate": 0.06044932997873693,
+              "trainer_win_rate": 0.08326272331058353,
+              "horse_days_since_last": 32.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 84,
+              "declared_weight": 1070.0,
+              "actual_weight": 119,
+              "draw": 4,
+              "horse_win_rate": 0.07819322501099453,
+              "jockey_win_rate": 0.053516360545829915,
+              "trainer_win_rate": 0.08262196676972537,
+              "horse_days_since_last": 42.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 5,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 83,
+              "declared_weight": 1148.0,
+              "actual_weight": 120,
+              "draw": 1,
+              "horse_win_rate": 0.07972329912749823,
+              "jockey_win_rate": 0.05383123946503879,
+              "trainer_win_rate": 0.08402598793110488,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 13,
+              "horse_age": 3,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 82,
+              "declared_weight": 1266.0,
+              "actual_weight": 119,
+              "draw": 12,
+              "horse_win_rate": 0.0891953742713594,
+              "jockey_win_rate": 0.2307713977174708,
+              "trainer_win_rate": 0.13388292809411248,
+              "horse_days_since_last": 29.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            },
+            {
+              "horse_no": 14,
+              "horse_age": 3,
+              "horse_country": "IRE",
+              "horse_type": "Gelding",
+              "horse_rating": 81,
+              "declared_weight": 1092.0,
+              "actual_weight": 118,
+              "draw": 2,
+              "horse_win_rate": 0.07851698824909117,
+              "jockey_win_rate": 0.08008732801407299,
+              "trainer_win_rate": 0.07509888961324533,
+              "horse_days_since_last": 21.0,
+              "horse_no_history": 0,
+              "gear_any": 0
+            }
+          ]
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].",
+            "trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 13,
+            "prob_ganar": 0.1904
+          },
+          {
+            "ranking": 2,
+            "horse_no": 7,
+            "prob_ganar": 0.1021
+          },
+          {
+            "ranking": 3,
+            "horse_no": 3,
+            "prob_ganar": 0.0847
+          },
+          {
+            "ranking": 4,
+            "horse_no": 9,
+            "prob_ganar": 0.0814
+          },
+          {
+            "ranking": 5,
+            "horse_no": 8,
+            "prob_ganar": 0.0784
+          },
+          {
+            "ranking": 6,
+            "horse_no": 5,
+            "prob_ganar": 0.0754
+          },
+          {
+            "ranking": 7,
+            "horse_no": 6,
+            "prob_ganar": 0.0688
+          },
+          {
+            "ranking": 8,
+            "horse_no": 2,
+            "prob_ganar": 0.0643
+          },
+          {
+            "ranking": 9,
+            "horse_no": 4,
+            "prob_ganar": 0.0627
+          },
+          {
+            "ranking": 10,
+            "horse_no": 1,
+            "prob_ganar": 0.0542
+          },
+          {
+            "ranking": 11,
+            "horse_no": 10,
+            "prob_ganar": 0.0387
+          },
+          {
+            "ranking": 12,
+            "horse_no": 14,
+            "prob_ganar": 0.0367
+          },
+          {
+            "ranking": 13,
+            "horse_no": 12,
+            "prob_ganar": 0.0344
+          },
+          {
+            "ranking": 14,
+            "horse_no": 11,
+            "prob_ganar": 0.0279
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 15
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6348
+      },
+      "salida": {
+        "race_id": 6348,
+        "ganadores": [
+          2
+        ],
+        "podio": [
+          {
+            "horse_no": 2,
+            "posicion": 1
+          },
+          {
+            "horse_no": 4,
+            "posicion": 2
+          },
+          {
+            "horse_no": 8,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 13,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 8,
+        "favorito_del_mercado": {
+          "horse_no": 5,
+          "cuota_final": 1.6,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 10
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 1
+    }
+  ],
+  "respuesta": "Carrera 6339 (2005-08-28): el caballo con más chances según el modelo es el 12 (28.3 % de probabilidad de ganar).\n  Ranking: 1.º n.º 12 (28.3 %), 2.º n.º 4 (20.2 %), 3.º n.º 5 (9.1 %), 4.º n.º 2 (7.7 %), 5.º n.º 14 (6.2 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 2. El modelo eligió al 12 y no acertó: al ganador lo había puesto 4.º.\n  El favorito del mercado era el 4 (cuota 1.3) y no acertó.\nCarrera 6340 (2005-08-28): el caballo con más chances según el modelo es el 12 (15.3 % de probabilidad de ganar).\n  Ranking: 1.º n.º 12 (15.3 %), 2.º n.º 13 (14.2 %), 3.º n.º 7 (10.8 %), 4.º n.º 11 (9.4 %), 5.º n.º 8 (8.9 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 4. El modelo eligió al 12 y no acertó: al ganador lo había puesto 8.º.\n  El favorito del mercado era el 12 (cuota 3.4) y no acertó.\nCarrera 6341 (2005-08-28): el caballo con más chances según el modelo es el 11 (24.2 % de probabilidad de ganar).\n  Ranking: 1.º n.º 11 (24.2 %), 2.º n.º 4 (15.7 %), 3.º n.º 1 (10.9 %), 4.º n.º 3 (10.5 %), 5.º n.º 2 (8.9 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 3. El modelo eligió al 11 y no acertó: al ganador lo había puesto 4.º.\n  El favorito del mercado era el 11 (cuota 1.8) y no acertó.\nCarrera 6342 (2005-08-28): el caballo con más chances según el modelo es el 11 (14.9 % de probabilidad de ganar).\n  Ranking: 1.º n.º 11 (14.9 %), 2.º n.º 1 (12.5 %), 3.º n.º 7 (10.8 %), 4.º n.º 5 (8.5 %), 5.º n.º 12 (8.4 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 4. El modelo eligió al 11 y no acertó: al ganador lo había puesto 6.º.\n  El favorito del mercado era el 1 (cuota 1.5) y no acertó.\nCarrera 6343 (2005-08-28): el caballo con más chances según el modelo es el 5 (33.8 % de probabilidad de ganar).\n  Ranking: 1.º n.º 5 (33.8 %), 2.º n.º 2 (14.3 %), 3.º n.º 4 (14.1 %), 4.º n.º 1 (11.2 %), 5.º n.º 3 (8.0 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 1. El modelo eligió al 5 y no acertó: al ganador lo había puesto 4.º.\n  El favorito del mercado era el 2 (cuota 2.2) y no acertó.\nCarrera 6344 (2005-08-28): el caballo con más chances según el modelo es el 7 (23.8 % de probabilidad de ganar).\n  Ranking: 1.º n.º 7 (23.8 %), 2.º n.º 3 (14.6 %), 3.º n.º 4 (13.7 %), 4.º n.º 1 (11.2 %), 5.º n.º 9 (10.1 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n  Resultado real: ganó el caballo 6. El modelo eligió al 7 y no acertó: al ganador lo había puesto 6.º.\n  El favorito del mercado era el 7 (cuota 3.3) y no acertó.\nCarrera 6345 (2005-08-28): el caballo con más chances según el modelo es el 1 (36.8 % de probabilidad de ganar).\n  Ranking: 1.º n.º 1 (36.8 %), 2.º n.º 2 (11.0 %), 3.º n.º 5 (9.1 %), 4.º n.º 6 (7.9 %), 5.º n.º 13 (7.6 %) …\n  Advertencias:\n    - horse_rating: valores [136] fuera del rango de train [15, 134].\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 5. El modelo eligió al 1 y no acertó: al ganador lo había puesto 3.º.\n  El favorito del mercado era el 1 (cuota 3.2) y no acertó.\nCarrera 6346 (2005-08-28): el caballo con más chances según el modelo es el 3 (27.8 % de probabilidad de ganar).\n  Ranking: 1.º n.º 3 (27.8 %), 2.º n.º 2 (14.6 %), 3.º n.º 8 (12.0 %), 4.º n.º 1 (7.7 %), 5.º n.º 7 (7.1 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n  Resultado real: ganó el caballo 2. El modelo eligió al 3 y no acertó: al ganador lo había puesto 2.º.\n  El favorito del mercado era el 2 (cuota 1.7) y acertó.\nCarrera 6347 (2005-08-28): el caballo con más chances según el modelo es el 9 (23.7 % de probabilidad de ganar).\n  Ranking: 1.º n.º 9 (23.7 %), 2.º n.º 1 (11.8 %), 3.º n.º 2 (11.1 %), 4.º n.º 8 (10.2 %), 5.º n.º 3 (7.8 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 9. El modelo eligió al 9 y acertó.\n  El favorito del mercado era el 9 (cuota 1.6) y acertó.\nCarrera 6348 (2005-08-28): el caballo con más chances según el modelo es el 13 (19.0 % de probabilidad de ganar).\n  Ranking: 1.º n.º 13 (19.0 %), 2.º n.º 7 (10.2 %), 3.º n.º 3 (8.5 %), 4.º n.º 9 (8.1 %), 5.º n.º 8 (7.8 %) …\n  Advertencias:\n    - jockey_win_rate: valores [0.231] fuera del rango de train [0.023422, 0.209682].\n    - trainer_win_rate: valores [0.134] fuera del rango de train [0.0526266, 0.132441].\n  Resultado real: ganó el caballo 2. El modelo eligió al 13 y no acertó: al ganador lo había puesto 8.º.\n  El favorito del mercado era el 5 (cuota 1.6) y no acertó.\nEn estas 10 carreras el modelo acertó 1.\nConfiabilidad: en 2005 el modelo acertó al ganador en el 21.50% de las carreras (azar: 8.10%; favorito del mercado: 29.00%).",
+  "segundos": 0.26
+}

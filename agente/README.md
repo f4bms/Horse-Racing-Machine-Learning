@@ -25,6 +25,7 @@ Cada acción queda registrada en `logs/` como un JSON.
 | `agente.py` | Las acciones del agente, el ejecutor, el redactor, el registro y el menú |
 | `carrera_ejemplo.json` | Una carrera (la 5883) en el formato de entrada de una carrera nueva (para pruebas) |
 | `carreras_prueba.json` | Las 10 carreras más recientes del dataset (28/08/2005), sin resultado ni cuotas (para pruebas) |
+| `hkjc_20261206_ST_R1.json`, `hkjc_20261206_ST_R2.json` | Dos carreras reales recientes (Sha Tin, 06/12/2026), armadas con datos públicos del HKJC (para pruebas) |
 | `Etapa3_Agente.ipynb` | Anotaciones, explicaciones, instructivo, ejemplos y pruebas |
 | `logs/` | Un JSON por acción: `<accion>_<fecha>.json` |
 
@@ -159,6 +160,21 @@ compararla después con el resultado real:
 El campo `carrera` de cada elemento tiene el mismo formato que `carrera_ejemplo.json`. El archivo no incluye resultados
 ni cuotas: esos datos se consultan aparte con la función de `resultado_real`.
 
+### Carreras reales recientes (`hkjc_20261206_ST_R*.json`)
+
+Muestran que `analizar_carrera_nueva` (opción 5) sirve con carreras actuales, que no están en el dataset y no
+necesitan ningún ID. Tienen `condiciones` y `caballos` en el mismo formato que `carrera_ejemplo.json`, más tres
+campos que el agente ignora:
+
+- `fuente` y `como_se_calculo`: de qué páginas del HKJC sale cada dato y cómo se calcularon las tasas de victorias, con
+  la misma fórmula del dataset (`(victorias + k · 0.0801) / (carreras + k)`). Las tasas de jinete y entrenador son de
+  la temporada actual, sin contar ese día (para evitar data leakage), así que son una aproximación.
+- `resultado`: ganador, favorito del mercado y puesto y cuota de cada caballo, para comparar a mano (estas carreras no
+  están en el dataset, así que `resultado_real` no las conoce).
+
+En la carrera 2, dos caballos cargaron 135 lb, pero en el archivo figuran con 133, que es el máximo limitado por el modelo,
+así no queda fuera de dominio sond atos relativamente cercanos y se puede usar el ejemplo como prueba.
+
 ### Registro (`logs/<accion>_<fecha>.json`)
 
 ```json
@@ -190,4 +206,4 @@ tiene `pasos` y `herramientas` vacíos y el motivo en `respuesta`.
 
 ## Declaración de IA
 
-Está se uso como soporte para entender el funcionamiento que debe de realizar un agente, validar el funcionamiento por si se paso algo en alto, redacción de los JSON (y base de la explicación del formato de los JSON en el README). Además, proporcionó una gu૭ no final para pruebas del agente.
+Esta se uso como soporte para entender el funcionamiento que debe de realizar un agente, validar el funcionamiento por si se paso algo en alto, redacción de los JSON (y base de la explicación del formato de los JSON en el README). Además, proporcionó una guía no final para pruebas del agente; así como para obtener los datos de la página oficial de hkjc y usar ejemplos actuales en las pruebas, en dicha página también se puede consultar más sobre las categorías contempladas.
