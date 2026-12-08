@@ -1,0 +1,161 @@
+{
+  "fecha": "2026-12-07T20:36:54",
+  "accion": "explicar_caballo",
+  "entradas": {
+    "race_id": 6000,
+    "horse_no": 99
+  },
+  "pasos": [
+    "predecir_carrera",
+    "explicar_caballo",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6000
+      },
+      "salida": {
+        "race_id": 6000,
+        "fecha": "2005-02-20",
+        "split": "test",
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "horse_rating: valores [10] fuera del rango de train [15, 134].",
+            "jockey_win_rate: valores [0.23] fuera del rango de train [0.023422, 0.209682]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 12,
+            "prob_ganar": 0.1348
+          },
+          {
+            "ranking": 2,
+            "horse_no": 14,
+            "prob_ganar": 0.1196
+          },
+          {
+            "ranking": 3,
+            "horse_no": 2,
+            "prob_ganar": 0.0962
+          },
+          {
+            "ranking": 4,
+            "horse_no": 10,
+            "prob_ganar": 0.0945
+          },
+          {
+            "ranking": 5,
+            "horse_no": 9,
+            "prob_ganar": 0.094
+          },
+          {
+            "ranking": 6,
+            "horse_no": 7,
+            "prob_ganar": 0.0831
+          },
+          {
+            "ranking": 7,
+            "horse_no": 8,
+            "prob_ganar": 0.0661
+          },
+          {
+            "ranking": 8,
+            "horse_no": 13,
+            "prob_ganar": 0.066
+          },
+          {
+            "ranking": 9,
+            "horse_no": 3,
+            "prob_ganar": 0.0577
+          },
+          {
+            "ranking": 10,
+            "horse_no": 11,
+            "prob_ganar": 0.0568
+          },
+          {
+            "ranking": 11,
+            "horse_no": 4,
+            "prob_ganar": 0.0402
+          },
+          {
+            "ranking": 12,
+            "horse_no": 5,
+            "prob_ganar": 0.0353
+          },
+          {
+            "ranking": 13,
+            "horse_no": 6,
+            "prob_ganar": 0.0344
+          },
+          {
+            "ranking": 14,
+            "horse_no": 1,
+            "prob_ganar": 0.0213
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 23
+    },
+    {
+      "herramienta": "explicar_caballo",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6000,
+        "horse_no": 99
+      },
+      "salida": {
+        "error": "El caballo 99 no corre en la carrera 6000. Caballos: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+      },
+      "es_error": true,
+      "ms": 1
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 2
+    }
+  ],
+  "respuesta": "Carrera 6000 (2005-02-20): el caballo con más chances según el modelo es el 12 (13.5 % de probabilidad de ganar).\n  Ranking: 1.º n.º 12 (13.5 %), 2.º n.º 14 (12.0 %), 3.º n.º 2 (9.6 %), 4.º n.º 10 (9.4 %), 5.º n.º 9 (9.4 %) …\n  Advertencias:\n    - horse_rating: valores [10] fuera del rango de train [15, 134].\n    - jockey_win_rate: valores [0.23] fuera del rango de train [0.023422, 0.209682].\nNo se pudo completar explicar_caballo: El caballo 99 no corre en la carrera 6000. Caballos: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]\nConfiabilidad: en 2005 el modelo acertó al ganador en el 21.50% de las carreras (azar: 8.10%; favorito del mercado: 29.00%).",
+  "segundos": 0.026
+}

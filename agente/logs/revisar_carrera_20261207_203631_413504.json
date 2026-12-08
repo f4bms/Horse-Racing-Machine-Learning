@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-07T20:36:31",
+  "accion": "revisar_carrera",
+  "entradas": {
+    "race_id": 5507
+  },
+  "pasos": [
+    "predecir_carrera",
+    "resultado_real",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera",
+      "titulo": null,
+      "entrada": {
+        "race_id": 5507
+      },
+      "salida": {
+        "race_id": 5507,
+        "fecha": "2004-08-07",
+        "split": "val",
+        "dominio": {
+          "estado": "advertencia",
+          "motivos": [
+            "horse_rating: valores [138] fuera del rango de train [15, 134].",
+            "horse_win_rate: valores [0.171] fuera del rango de train [0.0563046, 0.170803].",
+            "jockey_win_rate: valores [0.224] fuera del rango de train [0.023422, 0.209682]."
+          ]
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 1,
+            "prob_ganar": 0.4767
+          },
+          {
+            "ranking": 2,
+            "horse_no": 9,
+            "prob_ganar": 0.1262
+          },
+          {
+            "ranking": 3,
+            "horse_no": 8,
+            "prob_ganar": 0.1037
+          },
+          {
+            "ranking": 4,
+            "horse_no": 6,
+            "prob_ganar": 0.0828
+          },
+          {
+            "ranking": 5,
+            "horse_no": 4,
+            "prob_ganar": 0.069
+          },
+          {
+            "ranking": 6,
+            "horse_no": 5,
+            "prob_ganar": 0.0488
+          },
+          {
+            "ranking": 7,
+            "horse_no": 2,
+            "prob_ganar": 0.0361
+          },
+          {
+            "ranking": 8,
+            "horse_no": 3,
+            "prob_ganar": 0.036
+          },
+          {
+            "ranking": 9,
+            "horse_no": 7,
+            "prob_ganar": 0.0207
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 16
+    },
+    {
+      "herramienta": "resultado_real",
+      "titulo": null,
+      "entrada": {
+        "race_id": 5507
+      },
+      "salida": {
+        "race_id": 5507,
+        "ganadores": [
+          5
+        ],
+        "podio": [
+          {
+            "horse_no": 5,
+            "posicion": 1
+          },
+          {
+            "horse_no": 4,
+            "posicion": 2
+          },
+          {
+            "horse_no": 1,
+            "posicion": 3
+          }
+        ],
+        "prediccion_del_modelo": 1,
+        "modelo_acerto": false,
+        "ranking_del_ganador_segun_modelo": 6,
+        "favorito_del_mercado": {
+          "horse_no": 1,
+          "cuota_final": 1.4,
+          "acerto": false
+        }
+      },
+      "es_error": false,
+      "ms": 11
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 2
+    }
+  ],
+  "respuesta": "Carrera 5507 (2004-08-07): el caballo con más chances según el modelo es el 1 (47.7 % de probabilidad de ganar).\n  Ranking: 1.º n.º 1 (47.7 %), 2.º n.º 9 (12.6 %), 3.º n.º 8 (10.4 %), 4.º n.º 6 (8.3 %), 5.º n.º 4 (6.9 %) …\n  Advertencias:\n    - horse_rating: valores [138] fuera del rango de train [15, 134].\n    - horse_win_rate: valores [0.171] fuera del rango de train [0.0563046, 0.170803].\n    - jockey_win_rate: valores [0.224] fuera del rango de train [0.023422, 0.209682].\n  Resultado real: ganó el caballo 5. El modelo eligió al 1 y no acertó: al ganador lo había puesto 6.º.\n  El favorito del mercado era el 1 (cuota 1.4) y no acertó.\nConfiabilidad: en 2005 el modelo acertó al ganador en el 21.50% de las carreras (azar: 8.10%; favorito del mercado: 29.00%).",
+  "segundos": 0.028
+}

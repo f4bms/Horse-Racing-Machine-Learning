@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-07T12:47:29",
+  "accion": "analizar_carrera_nueva",
+  "entradas": {
+    "origen": "diccionario"
+  },
+  "pasos": [
+    "predecir_carrera_nueva",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": null,
+      "entrada": {
+        "carrera": {
+          "condiciones": {
+            "venue": "ST",
+            "distance": 1200
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_rating": 60
+            },
+            {
+              "horse_no": 2,
+              "horse_rating": 70
+            }
+          ]
+        }
+      },
+      "salida": {
+        "error": "La carrera está incompleta o tiene datos de más.",
+        "problemas": [
+          "condiciones: faltan ['config', 'surface', 'going', 'horse_ratings', 'prize', 'race_class']",
+          "caballo 1: faltan ['horse_age', 'horse_country', 'horse_type', 'declared_weight', 'actual_weight', 'draw', 'horse_win_rate', 'jockey_win_rate', 'trainer_win_rate', 'horse_days_since_last', 'horse_no_history', 'gear_any']",
+          "caballo 2: faltan ['horse_age', 'horse_country', 'horse_type', 'declared_weight', 'actual_weight', 'draw', 'horse_win_rate', 'jockey_win_rate', 'trainer_win_rate', 'horse_days_since_last', 'horse_no_history', 'gear_any']"
+        ]
+      },
+      "es_error": true,
+      "ms": 0
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 2
+    }
+  ],
+  "respuesta": "No se pudo completar predecir_carrera_nueva: La carrera está incompleta o tiene datos de más.\n  - condiciones: faltan ['config', 'surface', 'going', 'horse_ratings', 'prize', 'race_class']\n  - caballo 1: faltan ['horse_age', 'horse_country', 'horse_type', 'declared_weight', 'actual_weight', 'draw', 'horse_win_rate', 'jockey_win_rate', 'trainer_win_rate', 'horse_days_since_last', 'horse_no_history', 'gear_any']\n  - caballo 2: faltan ['horse_age', 'horse_country', 'horse_type', 'declared_weight', 'actual_weight', 'draw', 'horse_win_rate', 'jockey_win_rate', 'trainer_win_rate', 'horse_days_since_last', 'horse_no_history', 'gear_any']",
+  "segundos": 0.002
+}

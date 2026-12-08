@@ -1,0 +1,602 @@
+{
+  "fecha": "2026-12-07T20:36:54",
+  "accion": "analizar_carrera_nueva",
+  "entradas": {
+    "origen": "diccionario"
+  },
+  "pasos": [
+    "predecir_carrera_nueva",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera_nueva",
+      "titulo": null,
+      "entrada": {
+        "carrera": {
+          "descripcion": "HKJC 2026/12/06 ST R1 (ASHLEY HANDICAP), carrera real ya corrida. Usar con la opción 5 o agente.analizar_carrera_nueva(ruta); el resultado está aparte para comparar a mano.",
+          "fuente": "racing.hkjc.com: resultados, perfiles de caballos, jinetes y entrenadores (consultado 2026-12-07)",
+          "como_se_calculo": {
+            "tasas": "(victorias_previas + k*0.0801) / (carreras_previas + k), igual que el dataset; k caballo=100, jinete=50, entrenador=500",
+            "jinete_y_entrenador": "victorias y carreras de la temporada 26/27 hasta el 06/12/2026, menos lo hecho ese mismo día (el dataset usa todo el historial desde 1997, así que es una aproximación)",
+            "caballo": "carreras y victorias en Hong Kong anteriores al 06/12/2026, de su historial en el perfil (el perfil muestra las 3 últimas temporadas)",
+            "pista_all_weather": "surface=1 y config='A', como codifica el dataset todas las carreras en arena de Sha Tin"
+          },
+          "condiciones": {
+            "venue": "ST",
+            "config": "A",
+            "surface": 1,
+            "distance": 1200,
+            "going": "GOOD",
+            "horse_ratings": "40-0",
+            "prize": 875000.0,
+            "race_class": 5
+          },
+          "caballos": [
+            {
+              "horse_no": 1,
+              "horse_age": 7,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 39,
+              "declared_weight": 1093.0,
+              "actual_weight": 128,
+              "draw": 5,
+              "horse_win_rate": 0.08808,
+              "jockey_win_rate": 0.120628,
+              "trainer_win_rate": 0.077119,
+              "horse_days_since_last": 28.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 2,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 37,
+              "declared_weight": 1093.0,
+              "actual_weight": 133,
+              "draw": 2,
+              "horse_win_rate": 0.078348,
+              "jockey_win_rate": 0.092685,
+              "trainer_win_rate": 0.075224,
+              "horse_days_since_last": 179.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 3,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 35,
+              "declared_weight": 1141.0,
+              "actual_weight": 131,
+              "draw": 10,
+              "horse_win_rate": 0.077672,
+              "jockey_win_rate": 0.061969,
+              "trainer_win_rate": 0.068822,
+              "horse_days_since_last": 32.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 4,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 35,
+              "declared_weight": 1132.0,
+              "actual_weight": 129,
+              "draw": 3,
+              "horse_win_rate": 0.072818,
+              "jockey_win_rate": 0.123311,
+              "trainer_win_rate": 0.078659,
+              "horse_days_since_last": 25.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 5,
+              "horse_age": 6,
+              "horse_country": "NZ",
+              "horse_type": "Gelding",
+              "horse_rating": 35,
+              "declared_weight": 1080.0,
+              "actual_weight": 131,
+              "draw": 11,
+              "horse_win_rate": 0.077009,
+              "jockey_win_rate": 0.070197,
+              "trainer_win_rate": 0.081166,
+              "horse_days_since_last": 28.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 6,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 32,
+              "declared_weight": 1095.0,
+              "actual_weight": 128,
+              "draw": 4,
+              "horse_win_rate": 0.069052,
+              "jockey_win_rate": 0.072818,
+              "trainer_win_rate": 0.075908,
+              "horse_days_since_last": 28.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 7,
+              "horse_age": 7,
+              "horse_country": "FR",
+              "horse_type": "Gelding",
+              "horse_rating": 31,
+              "declared_weight": 1099.0,
+              "actual_weight": 127,
+              "draw": 12,
+              "horse_win_rate": 0.069308,
+              "jockey_win_rate": 0.084698,
+              "trainer_win_rate": 0.074148,
+              "horse_days_since_last": 14.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 8,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 31,
+              "declared_weight": 1109.0,
+              "actual_weight": 127,
+              "draw": 7,
+              "horse_win_rate": 0.070885,
+              "jockey_win_rate": 0.070263,
+              "trainer_win_rate": 0.079517,
+              "horse_days_since_last": 25.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 9,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 30,
+              "declared_weight": 1166.0,
+              "actual_weight": 126,
+              "draw": 1,
+              "horse_win_rate": 0.065656,
+              "jockey_win_rate": 0.080427,
+              "trainer_win_rate": 0.074801,
+              "horse_days_since_last": 39.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 10,
+              "horse_age": 6,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 30,
+              "declared_weight": 1145.0,
+              "actual_weight": 126,
+              "draw": 9,
+              "horse_win_rate": 0.065122,
+              "jockey_win_rate": 0.034511,
+              "trainer_win_rate": 0.072406,
+              "horse_days_since_last": 28.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 11,
+              "horse_age": 5,
+              "horse_country": "AUS",
+              "horse_type": "Gelding",
+              "horse_rating": 29,
+              "declared_weight": 1098.0,
+              "actual_weight": 125,
+              "draw": 6,
+              "horse_win_rate": 0.073852,
+              "jockey_win_rate": 0.087403,
+              "trainer_win_rate": 0.084692,
+              "horse_days_since_last": 32.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            },
+            {
+              "horse_no": 12,
+              "horse_age": 4,
+              "horse_country": "GB",
+              "horse_type": "Gelding",
+              "horse_rating": 21,
+              "declared_weight": 1110.0,
+              "actual_weight": 117,
+              "draw": 8,
+              "horse_win_rate": 0.073852,
+              "jockey_win_rate": 0.046658,
+              "trainer_win_rate": 0.070458,
+              "horse_days_since_last": 22.0,
+              "horse_no_history": 0,
+              "gear_any": 1
+            }
+          ],
+          "resultado": {
+            "ganador": 8,
+            "favorito_del_mercado": 7,
+            "cuota_favorito": 3.9,
+            "por_caballo": [
+              {
+                "horse_no": 1,
+                "caballo": "MACANESE MASTER (J532)",
+                "jinete": "H Y Yuen",
+                "entrenador": "Y S Tsui",
+                "equipo": "V",
+                "caballo_victorias_carreras_previas": [
+                  3,
+                  25
+                ],
+                "jinete_victorias_montas_previas": [
+                  20,
+                  149
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  10,
+                  149
+                ],
+                "puesto": "7",
+                "cuota_final": 6.4
+              },
+              {
+                "horse_no": 2,
+                "caballo": "BLAZING BEAM (K103)",
+                "jinete": "R Ryan",
+                "entrenador": "K H Ting",
+                "equipo": "B-/TT",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  15
+                ],
+                "jinete_victorias_montas_previas": [
+                  1,
+                  4
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  2,
+                  59
+                ],
+                "puesto": "9",
+                "cuota_final": 24.0
+              },
+              {
+                "horse_no": 3,
+                "caballo": "GOR GOR (K104)",
+                "jinete": "K Teetan",
+                "entrenador": "B Crawford",
+                "equipo": "B2",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  16
+                ],
+                "jinete_victorias_montas_previas": [
+                  10,
+                  176
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  2,
+                  111
+                ],
+                "puesto": "11",
+                "cuota_final": 16.0
+              },
+              {
+                "horse_no": 4,
+                "caballo": "RUSSET GLOW (L059)",
+                "jinete": "C L Chau",
+                "entrenador": "M Newnham",
+                "equipo": "B/TT",
+                "caballo_victorias_carreras_previas": [
+                  0,
+                  10
+                ],
+                "jinete_victorias_montas_previas": [
+                  23,
+                  169
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  11,
+                  149
+                ],
+                "puesto": "8",
+                "cuota_final": 14.0
+              },
+              {
+                "horse_no": 5,
+                "caballo": "WAVE GARDEN (K209)",
+                "jinete": "K C Leung",
+                "entrenador": "C W Chang",
+                "equipo": "XB",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  17
+                ],
+                "jinete_victorias_montas_previas": [
+                  12,
+                  178
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  8,
+                  92
+                ],
+                "puesto": "3",
+                "cuota_final": 10.0
+              },
+              {
+                "horse_no": 6,
+                "caballo": "CONRAD THE GREAT (K217)",
+                "jinete": "M Guyon",
+                "entrenador": "D J Whyte",
+                "equipo": "SR-/CP2/TT",
+                "caballo_victorias_carreras_previas": [
+                  0,
+                  16
+                ],
+                "jinete_victorias_montas_previas": [
+                  0,
+                  5
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  8,
+                  133
+                ],
+                "puesto": "10",
+                "cuota_final": 12.0
+              },
+              {
+                "horse_no": 7,
+                "caballo": "VIVA CHALEUR (G368)",
+                "jinete": "A Atzeni",
+                "entrenador": "A S Cruz",
+                "equipo": "B/TT",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  30
+                ],
+                "jinete_victorias_montas_previas": [
+                  17,
+                  198
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  10,
+                  175
+                ],
+                "puesto": "6",
+                "cuota_final": 3.9
+              },
+              {
+                "horse_no": 8,
+                "caballo": "WINNING NOW (K532)",
+                "jinete": "H Doyle",
+                "entrenador": "F C Lor",
+                "equipo": "B-/PC1",
+                "caballo_victorias_carreras_previas": [
+                  0,
+                  13
+                ],
+                "jinete_victorias_montas_previas": [
+                  0,
+                  7
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  11,
+                  142
+                ],
+                "puesto": "1",
+                "cuota_final": 12.0
+              },
+              {
+                "horse_no": 9,
+                "caballo": "COLOURFUL WINNER (J312)",
+                "jinete": "J Orman",
+                "entrenador": "W Y So",
+                "equipo": "XB/CP2/TT",
+                "caballo_victorias_carreras_previas": [
+                  0,
+                  22
+                ],
+                "jinete_victorias_montas_previas": [
+                  12,
+                  149
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  7,
+                  129
+                ],
+                "puesto": "4",
+                "cuota_final": 4.3
+              },
+              {
+                "horse_no": 10,
+                "caballo": "SWAGGER BRO (K089)",
+                "jinete": "R Kingscote",
+                "entrenador": "J Richards",
+                "equipo": "B",
+                "caballo_victorias_carreras_previas": [
+                  0,
+                  23
+                ],
+                "jinete_victorias_montas_previas": [
+                  2,
+                  124
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  6,
+                  136
+                ],
+                "puesto": "2",
+                "cuota_final": 19.0
+              },
+              {
+                "horse_no": 11,
+                "caballo": "LUCKY BLESSING (K073)",
+                "jinete": "A Badel",
+                "entrenador": "W K Mo",
+                "equipo": "TT",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  22
+                ],
+                "jinete_victorias_montas_previas": [
+                  14,
+                  156
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  15,
+                  150
+                ],
+                "puesto": "12",
+                "cuota_final": 20.0
+              },
+              {
+                "horse_no": 12,
+                "caballo": "QUICK MONEY (K377)",
+                "jinete": "M L Yeung",
+                "entrenador": "C H Yip",
+                "equipo": "TT",
+                "caballo_victorias_carreras_previas": [
+                  1,
+                  22
+                ],
+                "jinete_victorias_montas_previas": [
+                  5,
+                  143
+                ],
+                "entrenador_victorias_carreras_previas": [
+                  3,
+                  111
+                ],
+                "puesto": "5",
+                "cuota_final": 26.0
+              }
+            ]
+          }
+        }
+      },
+      "salida": {
+        "dominio": {
+          "estado": "ok",
+          "motivos": []
+        },
+        "prediccion": [
+          {
+            "ranking": 1,
+            "horse_no": 4,
+            "prob_ganar": 0.1375
+          },
+          {
+            "ranking": 2,
+            "horse_no": 9,
+            "prob_ganar": 0.1183
+          },
+          {
+            "ranking": 3,
+            "horse_no": 12,
+            "prob_ganar": 0.1135
+          },
+          {
+            "ranking": 4,
+            "horse_no": 6,
+            "prob_ganar": 0.098
+          },
+          {
+            "ranking": 5,
+            "horse_no": 1,
+            "prob_ganar": 0.0949
+          },
+          {
+            "ranking": 6,
+            "horse_no": 11,
+            "prob_ganar": 0.0944
+          },
+          {
+            "ranking": 7,
+            "horse_no": 8,
+            "prob_ganar": 0.0909
+          },
+          {
+            "ranking": 8,
+            "horse_no": 7,
+            "prob_ganar": 0.0676
+          },
+          {
+            "ranking": 9,
+            "horse_no": 2,
+            "prob_ganar": 0.0676
+          },
+          {
+            "ranking": 10,
+            "horse_no": 10,
+            "prob_ganar": 0.0406
+          },
+          {
+            "ranking": 11,
+            "horse_no": 5,
+            "prob_ganar": 0.0385
+          },
+          {
+            "ranking": 12,
+            "horse_no": 3,
+            "prob_ganar": 0.0383
+          }
+        ],
+        "suma_prob": 1.0
+      },
+      "es_error": false,
+      "ms": 18
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 1
+    }
+  ],
+  "respuesta": "Carrera recibida: el caballo con más chances según el modelo es el 4 (13.8 % de probabilidad de ganar).\n  Ranking: 1.º n.º 4 (13.8 %), 2.º n.º 9 (11.8 %), 3.º n.º 12 (11.3 %), 4.º n.º 6 (9.8 %), 5.º n.º 1 (9.5 %) …\nConfiabilidad: en 2005 el modelo acertó al ganador en el 21.50% de las carreras (azar: 8.10%; favorito del mercado: 29.00%).",
+  "segundos": 0.019
+}

@@ -1,0 +1,67 @@
+{
+  "fecha": "2026-12-07T20:15:24",
+  "accion": "analizar_carrera",
+  "entradas": {
+    "race_id": 6000
+  },
+  "pasos": [
+    "predecir_carrera",
+    "desempeno_modelo"
+  ],
+  "herramientas": [
+    {
+      "herramienta": "predecir_carrera",
+      "titulo": null,
+      "entrada": {
+        "race_id": 6000
+      },
+      "salida": {
+        "error": "El verificador rechazó la salida del modelo.",
+        "problemas": [
+          "Las probabilidades suman 1.8000, no 1."
+        ]
+      },
+      "es_error": true,
+      "ms": 0
+    },
+    {
+      "herramienta": "desempeno_modelo",
+      "titulo": null,
+      "entrada": {},
+      "salida": {
+        "random": {
+          "acierto": 0.081,
+          "ic95": [
+            0.08,
+            0.083
+          ]
+        },
+        "market": {
+          "acierto": 0.29,
+          "ic95": [
+            0.249,
+            0.333
+          ]
+        },
+        "logreg": {
+          "acierto": 0.221,
+          "ic95": [
+            0.185,
+            0.257
+          ]
+        },
+        "lambdamart": {
+          "acierto": 0.215,
+          "ic95": [
+            0.179,
+            0.251
+          ]
+        }
+      },
+      "es_error": false,
+      "ms": 2
+    }
+  ],
+  "respuesta": "No se pudo completar predecir_carrera: El verificador rechazó la salida del modelo.\n  - Las probabilidades suman 1.8000, no 1.",
+  "segundos": 0.002
+}
